@@ -1,0 +1,17 @@
+# Serial capture logs (bring-up evidence, kept locally)
+logs/
+packmon_*.log
+packmon_*.csv
+
+# Large third-party reference material
+eval-adbms2950-basic-designsupport/
+eval-adbms2950-basic-designsupport.zip
+
+# Build / tooling output
+__pycache__/
+*.pyc
+build/
+*.bak
+
+# Local Claude Code settings
+.claude/settings.local.json

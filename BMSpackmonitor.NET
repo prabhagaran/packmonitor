@@ -1,0 +1,7682 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+C9
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+330pF
+DESCRIPTION
+SMT Capacitor
+Comment
+330pF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C10
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C11
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+330pF
+DESCRIPTION
+SMT Capacitor
+Comment
+330pF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C12
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+330pF
+DESCRIPTION
+SMT Capacitor
+Comment
+330pF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C13
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C14
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+330pF
+DESCRIPTION
+SMT Capacitor
+Comment
+330pF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C15
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C16
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C17
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C18
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C19
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C20
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C21
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C22
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C23
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C24
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C25
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C26
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C27
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+1uF
+DESCRIPTION
+SMT Capacitor
+Comment
+1uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C28
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+1uF
+DESCRIPTION
+SMT Capacitor
+Comment
+1uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C29
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+1uF
+DESCRIPTION
+SMT Capacitor
+Comment
+1uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C30
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C31
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+1uF
+DESCRIPTION
+SMT Capacitor
+Comment
+1uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C32
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+1uF
+DESCRIPTION
+SMT Capacitor
+Comment
+1uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C33
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C34
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C35
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C36
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C37
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C38
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C39
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C40
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C41
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+1uF
+DESCRIPTION
+SMT Capacitor
+Comment
+1uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C42
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+1uF
+DESCRIPTION
+SMT Capacitor
+Comment
+1uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C43
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+10uF
+DESCRIPTION
+SMT Capacitor
+Comment
+10uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C44
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C45
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C46
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+10uF
+DESCRIPTION
+SMT Capacitor
+Comment
+10uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C47
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C48
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C49
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+1uF
+DESCRIPTION
+SMT Capacitor
+Comment
+1uF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C50
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+470pF
+DESCRIPTION
+SMT Capacitor
+Comment
+470pF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+C51
+FOOTPRINT
+CAPC2012X70N
+PARTTYPE
+100nF
+DESCRIPTION
+SMT Capacitor
+Comment
+100nF
+Component Kind
+Standard
+Description
+SMT Capacitor
+Footprint
+CAPC2012X70N
+Ibis Model
+
+Library Name
+SCH - PASSIVES - CAPACITOR.SCHLIB
+Library Reference
+Capacitor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+D1
+FOOTPRINT
+TRANS_PMBT2222A
+PARTTYPE
+PESD12VL2BT
+DESCRIPTION
+
+Comment
+PESD12VL2BT
+Component Kind
+Standard
+Description
+
+Footprint
+TRANS_PMBT2222A
+Ibis Model
+
+Library Name
+PESD12VL2BT.SchLib
+Library Reference
+PESD12VL2BT
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+D2
+FOOTPRINT
+TRANS_PMBT2222A
+PARTTYPE
+PESD12VL2BT
+DESCRIPTION
+
+Comment
+PESD12VL2BT
+Component Kind
+Standard
+Description
+
+Footprint
+TRANS_PMBT2222A
+Ibis Model
+
+Library Name
+PESD12VL2BT.SchLib
+Library Reference
+PESD12VL2BT
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+D3
+FOOTPRINT
+SOT90P230X90-3N
+PARTTYPE
+BAS70-04
+DESCRIPTION
+
+Comment
+BAS70-04
+Component Kind
+Standard
+Description
+
+Footprint
+SOT90P230X90-3N
+Ibis Model
+
+Library Name
+BAS70-04.SchLib
+Library Reference
+BAS70-04
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+D4
+FOOTPRINT
+SOT90P230X90-3N
+PARTTYPE
+BAS70-04
+DESCRIPTION
+
+Comment
+BAS70-04
+Component Kind
+Standard
+Description
+
+Footprint
+SOT90P230X90-3N
+Ibis Model
+
+Library Name
+BAS70-04.SchLib
+Library Reference
+BAS70-04
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+D5
+FOOTPRINT
+DIO_BZT52H-C6V2,115
+PARTTYPE
+BZT52H-C6V2,115
+DESCRIPTION
+Zener Diode Single 6.2V 5% 10Ohm 830mW Automotive 2-Pin SOD-123F T/R
+Check_prices
+https://www.snapeda.com/parts/BZT52H-C6V2,115/Nexperia/view-part/?ref=eda
+Comment
+BZT52H-C6V2,115
+Component Kind
+Standard
+Description
+Zener Diode Single 6.2V 5% 10Ohm 830mW Automotive 2-Pin SOD-123F T/R
+Footprint
+DIO_BZT52H-C6V2,115
+Ibis Model
+
+Library Name
+BZT52H-C6V2_115.IntLib
+Library Reference
+BZT52H-C6V2,115
+MF
+Nexperia
+MP
+BZT52H-C6V2,115
+Package
+SOD123F-2 Nexperia USA Inc.
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/BZT52H-C6V2,115/Nexperia/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+D6
+FOOTPRINT
+DIO_BZT52H-C6V2,115
+PARTTYPE
+BZT52H-C6V2,115
+DESCRIPTION
+Zener Diode Single 6.2V 5% 10Ohm 830mW Automotive 2-Pin SOD-123F T/R
+Check_prices
+https://www.snapeda.com/parts/BZT52H-C6V2,115/Nexperia/view-part/?ref=eda
+Comment
+BZT52H-C6V2,115
+Component Kind
+Standard
+Description
+Zener Diode Single 6.2V 5% 10Ohm 830mW Automotive 2-Pin SOD-123F T/R
+Footprint
+DIO_BZT52H-C6V2,115
+Ibis Model
+
+Library Name
+BZT52H-C6V2_115.IntLib
+Library Reference
+BZT52H-C6V2,115
+MF
+Nexperia
+MP
+BZT52H-C6V2,115
+Package
+SOD123F-2 Nexperia USA Inc.
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/BZT52H-C6V2,115/Nexperia/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+FB1
+FOOTPRINT
+MMZ1608A222BTD25
+PARTTYPE
+1.5k 100MHz
+DESCRIPTION
+
+Comment
+1.5k 100MHz
+Component Kind
+Standard
+Description
+
+Footprint
+MMZ1608A222BTD25
+Ibis Model
+
+Library Name
+ferrite bead 0603.SchLib
+Library Reference
+Ferrite bead 0603
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+FB2
+FOOTPRINT
+MMZ1608A222BTD25
+PARTTYPE
+1.5k 100MHz
+DESCRIPTION
+
+Comment
+1.5k 100MHz
+Component Kind
+Standard
+Description
+
+Footprint
+MMZ1608A222BTD25
+Ibis Model
+
+Library Name
+ferrite bead 0603.SchLib
+Library Reference
+Ferrite bead 0603
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+FB3
+FOOTPRINT
+MMZ1608A222BTD25
+PARTTYPE
+1.5k 100MHz
+DESCRIPTION
+
+Comment
+1.5k 100MHz
+Component Kind
+Standard
+Description
+
+Footprint
+MMZ1608A222BTD25
+Ibis Model
+
+Library Name
+ferrite bead 0603.SchLib
+Library Reference
+Ferrite bead 0603
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+FB4
+FOOTPRINT
+MMZ1608A222BTD25
+PARTTYPE
+1.5k 100MHz
+DESCRIPTION
+
+Comment
+1.5k 100MHz
+Component Kind
+Standard
+Description
+
+Footprint
+MMZ1608A222BTD25
+Ibis Model
+
+Library Name
+ferrite bead 0603.SchLib
+Library Reference
+Ferrite bead 0603
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+FB5
+FOOTPRINT
+MMZ1608A222BTD25
+PARTTYPE
+1.5k 100MHz
+DESCRIPTION
+
+Comment
+1.5k 100MHz
+Component Kind
+Standard
+Description
+
+Footprint
+MMZ1608A222BTD25
+Ibis Model
+
+Library Name
+ferrite bead 0603.SchLib
+Library Reference
+Ferrite bead 0603
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+FB6
+FOOTPRINT
+MMZ1608A222BTD25
+PARTTYPE
+1.5k 100MHz
+DESCRIPTION
+
+Comment
+1.5k 100MHz
+Component Kind
+Standard
+Description
+
+Footprint
+MMZ1608A222BTD25
+Ibis Model
+
+Library Name
+ferrite bead 0603.SchLib
+Library Reference
+Ferrite bead 0603
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+HV1
+FOOTPRINT
+P-236-202
+PARTTYPE
+236-202
+DESCRIPTION
+<b>Serie 236,  Klemmenleiste für Leiterplatten 1 Lötstift/Pol / Series 236,  PCB terminal strip 1 solder pin/pole</b><br><br>Polzahl / Pole No.: 2 <br>Rastermaß / Pitch: 7.62 mm<br>Bemessungsspannung / Rated Voltage: 630  V<br>Nennstrom / Nominal Current: 24  A<br>Leiterquerschnitt / Conductor Size: 0.08 - 2.5 mm²<br>Anschlusstechnik / Connection Technology: CAGE CLAMP® <br>Lötstiftlänge: / Solder Pin Length: 4 mm<br>Leitereinführung (zur Platine) / Conductor entry angle (to PCB): 45 °<br>Farbe / Color: grau / gray <br><br>Stand: 01.01.2012. Die jeweils aktuellen Daten zu diesem Artikel finden Sie in unserem Produktkatalog, den Sie unter <a href="http://www.wago.com">www.wago.com</a> einsehen können. <br> As of: 01/01/2012. Please find the newest data for this article in our product catalogue, which can be viewed under <a href="http://www.wago.com">www.wago.com</a>.<br>
+Availability
+Unavailable
+Comment
+236-202
+Component Kind
+Standard
+Description
+<b>Serie 236,  Klemmenleiste für Leiterplatten 1 Lötstift/Pol / Series 236,  PCB terminal strip 1 solder pin/pole</b><br><br>Polzahl / Pole No.: 2 <br>Rastermaß / Pitch: 7.62 mm<br>Bemessungsspannung / Rated Voltage: 630  V<br>Nennstrom / Nominal Current: 24  A<br>Leiterquerschnitt / Conductor Size: 0.08 - 2.5 mm²<br>Anschlusstechnik / Connection Technology: CAGE CLAMP® <br>Lötstiftlänge: / Solder Pin Length: 4 mm<br>Leitereinführung (zur Platine) / Conductor entry angle (to PCB): 45 °<br>Farbe / Color: grau / gray <br><br>Stand: 01.01.2012. Die jeweils aktuellen Daten zu diesem Artikel finden Sie in unserem Produktkatalog, den Sie unter <a href="http://www.wago.com">www.wago.com</a> einsehen können. <br> As of: 01/01/2012. Please find the newest data for this article in our product catalogue, which can be viewed under <a href="http://www.wago.com">www.wago.com</a>.<br>
+Footprint
+P-236-202
+Ibis Model
+
+Library Name
+236-202.SchLib
+Library Reference
+236-202
+MF
+
+MP
+236-202
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+HV2
+FOOTPRINT
+P-236-202
+PARTTYPE
+236-202
+DESCRIPTION
+<b>Serie 236,  Klemmenleiste für Leiterplatten 1 Lötstift/Pol / Series 236,  PCB terminal strip 1 solder pin/pole</b><br><br>Polzahl / Pole No.: 2 <br>Rastermaß / Pitch: 7.62 mm<br>Bemessungsspannung / Rated Voltage: 630  V<br>Nennstrom / Nominal Current: 24  A<br>Leiterquerschnitt / Conductor Size: 0.08 - 2.5 mm²<br>Anschlusstechnik / Connection Technology: CAGE CLAMP® <br>Lötstiftlänge: / Solder Pin Length: 4 mm<br>Leitereinführung (zur Platine) / Conductor entry angle (to PCB): 45 °<br>Farbe / Color: grau / gray <br><br>Stand: 01.01.2012. Die jeweils aktuellen Daten zu diesem Artikel finden Sie in unserem Produktkatalog, den Sie unter <a href="http://www.wago.com">www.wago.com</a> einsehen können. <br> As of: 01/01/2012. Please find the newest data for this article in our product catalogue, which can be viewed under <a href="http://www.wago.com">www.wago.com</a>.<br>
+Availability
+Unavailable
+Comment
+236-202
+Component Kind
+Standard
+Description
+<b>Serie 236,  Klemmenleiste für Leiterplatten 1 Lötstift/Pol / Series 236,  PCB terminal strip 1 solder pin/pole</b><br><br>Polzahl / Pole No.: 2 <br>Rastermaß / Pitch: 7.62 mm<br>Bemessungsspannung / Rated Voltage: 630  V<br>Nennstrom / Nominal Current: 24  A<br>Leiterquerschnitt / Conductor Size: 0.08 - 2.5 mm²<br>Anschlusstechnik / Connection Technology: CAGE CLAMP® <br>Lötstiftlänge: / Solder Pin Length: 4 mm<br>Leitereinführung (zur Platine) / Conductor entry angle (to PCB): 45 °<br>Farbe / Color: grau / gray <br><br>Stand: 01.01.2012. Die jeweils aktuellen Daten zu diesem Artikel finden Sie in unserem Produktkatalog, den Sie unter <a href="http://www.wago.com">www.wago.com</a> einsehen können. <br> As of: 01/01/2012. Please find the newest data for this article in our product catalogue, which can be viewed under <a href="http://www.wago.com">www.wago.com</a>.<br>
+Footprint
+P-236-202
+Ibis Model
+
+Library Name
+236-202.SchLib
+Library Reference
+236-202
+MF
+
+MP
+236-202
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+HV3
+FOOTPRINT
+P-236-202
+PARTTYPE
+236-202
+DESCRIPTION
+<b>Serie 236,  Klemmenleiste für Leiterplatten 1 Lötstift/Pol / Series 236,  PCB terminal strip 1 solder pin/pole</b><br><br>Polzahl / Pole No.: 2 <br>Rastermaß / Pitch: 7.62 mm<br>Bemessungsspannung / Rated Voltage: 630  V<br>Nennstrom / Nominal Current: 24  A<br>Leiterquerschnitt / Conductor Size: 0.08 - 2.5 mm²<br>Anschlusstechnik / Connection Technology: CAGE CLAMP® <br>Lötstiftlänge: / Solder Pin Length: 4 mm<br>Leitereinführung (zur Platine) / Conductor entry angle (to PCB): 45 °<br>Farbe / Color: grau / gray <br><br>Stand: 01.01.2012. Die jeweils aktuellen Daten zu diesem Artikel finden Sie in unserem Produktkatalog, den Sie unter <a href="http://www.wago.com">www.wago.com</a> einsehen können. <br> As of: 01/01/2012. Please find the newest data for this article in our product catalogue, which can be viewed under <a href="http://www.wago.com">www.wago.com</a>.<br>
+Availability
+Unavailable
+Comment
+236-202
+Component Kind
+Standard
+Description
+<b>Serie 236,  Klemmenleiste für Leiterplatten 1 Lötstift/Pol / Series 236,  PCB terminal strip 1 solder pin/pole</b><br><br>Polzahl / Pole No.: 2 <br>Rastermaß / Pitch: 7.62 mm<br>Bemessungsspannung / Rated Voltage: 630  V<br>Nennstrom / Nominal Current: 24  A<br>Leiterquerschnitt / Conductor Size: 0.08 - 2.5 mm²<br>Anschlusstechnik / Connection Technology: CAGE CLAMP® <br>Lötstiftlänge: / Solder Pin Length: 4 mm<br>Leitereinführung (zur Platine) / Conductor entry angle (to PCB): 45 °<br>Farbe / Color: grau / gray <br><br>Stand: 01.01.2012. Die jeweils aktuellen Daten zu diesem Artikel finden Sie in unserem Produktkatalog, den Sie unter <a href="http://www.wago.com">www.wago.com</a> einsehen können. <br> As of: 01/01/2012. Please find the newest data for this article in our product catalogue, which can be viewed under <a href="http://www.wago.com">www.wago.com</a>.<br>
+Footprint
+P-236-202
+Ibis Model
+
+Library Name
+236-202.SchLib
+Library Reference
+236-202
+MF
+
+MP
+236-202
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+HVISO
+FOOTPRINT
+P-236-202
+PARTTYPE
+236-202
+DESCRIPTION
+<b>Serie 236,  Klemmenleiste für Leiterplatten 1 Lötstift/Pol / Series 236,  PCB terminal strip 1 solder pin/pole</b><br><br>Polzahl / Pole No.: 2 <br>Rastermaß / Pitch: 7.62 mm<br>Bemessungsspannung / Rated Voltage: 630  V<br>Nennstrom / Nominal Current: 24  A<br>Leiterquerschnitt / Conductor Size: 0.08 - 2.5 mm²<br>Anschlusstechnik / Connection Technology: CAGE CLAMP® <br>Lötstiftlänge: / Solder Pin Length: 4 mm<br>Leitereinführung (zur Platine) / Conductor entry angle (to PCB): 45 °<br>Farbe / Color: grau / gray <br><br>Stand: 01.01.2012. Die jeweils aktuellen Daten zu diesem Artikel finden Sie in unserem Produktkatalog, den Sie unter <a href="http://www.wago.com">www.wago.com</a> einsehen können. <br> As of: 01/01/2012. Please find the newest data for this article in our product catalogue, which can be viewed under <a href="http://www.wago.com">www.wago.com</a>.<br>
+Availability
+Unavailable
+Comment
+236-202
+Component Kind
+Standard
+Description
+<b>Serie 236,  Klemmenleiste für Leiterplatten 1 Lötstift/Pol / Series 236,  PCB terminal strip 1 solder pin/pole</b><br><br>Polzahl / Pole No.: 2 <br>Rastermaß / Pitch: 7.62 mm<br>Bemessungsspannung / Rated Voltage: 630  V<br>Nennstrom / Nominal Current: 24  A<br>Leiterquerschnitt / Conductor Size: 0.08 - 2.5 mm²<br>Anschlusstechnik / Connection Technology: CAGE CLAMP® <br>Lötstiftlänge: / Solder Pin Length: 4 mm<br>Leitereinführung (zur Platine) / Conductor entry angle (to PCB): 45 °<br>Farbe / Color: grau / gray <br><br>Stand: 01.01.2012. Die jeweils aktuellen Daten zu diesem Artikel finden Sie in unserem Produktkatalog, den Sie unter <a href="http://www.wago.com">www.wago.com</a> einsehen können. <br> As of: 01/01/2012. Please find the newest data for this article in our product catalogue, which can be viewed under <a href="http://www.wago.com">www.wago.com</a>.<br>
+Footprint
+P-236-202
+Ibis Model
+
+Library Name
+236-202.SchLib
+Library Reference
+236-202
+MF
+
+MP
+236-202
+Package
+None
+PCB3D
+
+Pin Info
+
+Price
+None
+Signal Integrity
+
+Simulation
+
+
+*
+]
+[
+DESIGNATOR
+J1
+FOOTPRINT
+1X6 connector
+PARTTYPE
+6 Pin
+DESCRIPTION
+
+Comment
+6 Pin
+Component Kind
+Standard
+Description
+
+Footprint
+1X6 connector
+Ibis Model
+
+Library Name
+SCH - CONNECTORS - 6 PIN.SCHLIB
+Library Reference
+6 Pin
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+J2
+FOOTPRINT
+2x6 Pin header
+PARTTYPE
+Header
+DESCRIPTION
+
+Comment
+Header
+Component Kind
+Standard
+Description
+
+Footprint
+2x6 Pin header
+Ibis Model
+
+Library Name
+SCH - CONNECTORS - 2x3 PIN.SCHLIB
+Library Reference
+2x3 Pin
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+J3
+FOOTPRINT
+2x14 connector
+PARTTYPE
+14 PIN
+DESCRIPTION
+
+Comment
+14 PIN
+Component Kind
+Standard
+Description
+
+Footprint
+2x14 connector
+Ibis Model
+
+Library Name
+SCH - CONNECTORS - 14 PIN DUAL ROW.SchLib
+Library Reference
+14 Pin Dual Row
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+J4
+FOOTPRINT
+2x14 connector
+PARTTYPE
+14 PIN
+DESCRIPTION
+
+Comment
+14 PIN
+Component Kind
+Standard
+Description
+
+Footprint
+2x14 connector
+Ibis Model
+
+Library Name
+SCH - CONNECTORS - 14 PIN DUAL ROW.SchLib
+Library Reference
+14 Pin Dual Row
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+J5
+FOOTPRINT
+MOLEX_5023520200
+PARTTYPE
+2 Pin
+DESCRIPTION
+
+Comment
+2 Pin
+Component Kind
+Standard
+Description
+
+Footprint
+MOLEX_5023520200
+Ibis Model
+
+Library Name
+SCH - CONNECTORS - 2 PIN.SCHLIB
+Library Reference
+2 Pin
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+J6
+FOOTPRINT
+MOLEX_5023520200
+PARTTYPE
+2 Pin
+DESCRIPTION
+
+Comment
+2 Pin
+Component Kind
+Standard
+Description
+
+Footprint
+MOLEX_5023520200
+Ibis Model
+
+Library Name
+SCH - CONNECTORS - 2 PIN.SCHLIB
+Library Reference
+2 Pin
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+J7
+FOOTPRINT
+474818-E 8 pin connector
+PARTTYPE
+8 Pin 474818-E
+DESCRIPTION
+
+Comment
+8 Pin 474818-E
+Component Kind
+Standard
+Description
+
+Footprint
+474818-E 8 pin connector
+Ibis Model
+
+Library Name
+SCH - CONNECTORS - 8 PIN.SCHLIB
+Library Reference
+8 Pin
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+J8
+FOOTPRINT
+691216710002
+PARTTYPE
+691216710002
+DESCRIPTION
+2 Position Wire to Board Terminal Block Horizontal with Board 0.197 (5.00mm) Through Hole
+Check_prices
+https://www.snapeda.com/parts/691216710002/W%25C3%25BCrth+Elektronik+Midcom/view-part/?ref=eda
+Comment
+691216710002
+Component Kind
+Standard
+Description
+2 Position Wire to Board Terminal Block Horizontal with Board 0.197 (5.00mm) Through Hole
+Footprint
+691216710002
+Ibis Model
+
+Library Name
+691216710002.IntLib
+Library Reference
+691216710002
+MF
+Würth Elektronik
+MP
+691216710002
+Package
+None
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+SnapEDA_Link
+https://www.snapeda.com/parts/691216710002/W%25C3%25BCrth+Elektronik+Midcom/view-part/?ref=snap
+
+*
+]
+[
+DESIGNATOR
+Q1
+FOOTPRINT
+DPAK228P987X240-3N
+PARTTYPE
+STD4NK100Z
+DESCRIPTION
+
+Comment
+STD4NK100Z
+Component Kind
+Standard
+Description
+
+Footprint
+DPAK228P987X240-3N
+Ibis Model
+
+Library Name
+STD4NK100Z.SchLib
+Library Reference
+STD4NK100Z
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+Q2
+FOOTPRINT
+DPAK228P987X240-3N
+PARTTYPE
+STD4NK100Z
+DESCRIPTION
+
+Comment
+STD4NK100Z
+Component Kind
+Standard
+Description
+
+Footprint
+DPAK228P987X240-3N
+Ibis Model
+
+Library Name
+STD4NK100Z.SchLib
+Library Reference
+STD4NK100Z
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+Q3
+FOOTPRINT
+DPAK228P987X240-3N
+PARTTYPE
+STD4NK100Z
+DESCRIPTION
+
+Comment
+STD4NK100Z
+Component Kind
+Standard
+Description
+
+Footprint
+DPAK228P987X240-3N
+Ibis Model
+
+Library Name
+STD4NK100Z.SchLib
+Library Reference
+STD4NK100Z
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+Q4
+FOOTPRINT
+SOT-23
+PARTTYPE
+SI2301CDS-T1-GE3
+DESCRIPTION
+P-Channel 20 V 3.1A (Tc) 860mW (Ta), 1.6W (Tc) Surface Mount SOT-23-3 (TO-236)
+Availability
+In Stock
+Check_prices
+https://www.snapeda.com/parts/SI2301CDS-T1-GE3/Vishay+Siliconix/view-part/?ref=eda
+Comment
+SI2301CDS-T1-GE3
+Component Kind
+Standard
+Description
+P-Channel 20 V 3.1A (Tc) 860mW (Ta), 1.6W (Tc) Surface Mount SOT-23-3 (TO-236)
+Footprint
+SOT-23
+Ibis Model
+
+Library Name
+SI2301CDS-T1-GE3.IntLib
+Library Reference
+SI2301CDS-T1-GE3
+MF
+Vishay
+MP
+SI2301CDS-T1-GE3
+Package
+SOT-23-3 Vishay Siliconix
+PCB3D
+
+Pin Info
+
+Price
+None
+Purchase-URL
+https://pricing.snapeda.com/search?q=SI2301CDS-T1-GE3&ref=eda
+
+*
+]
+[
+DESIGNATOR
+R13
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+15
+DESCRIPTION
+SMT Resistor
+Comment
+15
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R14
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+15
+DESCRIPTION
+SMT Resistor
+Comment
+15
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R15
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+20
+DESCRIPTION
+SMT Resistor
+Comment
+20
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R16
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+43
+DESCRIPTION
+SMT Resistor
+Comment
+43
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R17
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+43
+DESCRIPTION
+SMT Resistor
+Comment
+43
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R18
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+20
+DESCRIPTION
+SMT Resistor
+Comment
+20
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R19
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+15
+DESCRIPTION
+SMT Resistor
+Comment
+15
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R20
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+15
+DESCRIPTION
+SMT Resistor
+Comment
+15
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R21
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+20
+DESCRIPTION
+SMT Resistor
+Comment
+20
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R22
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+43
+DESCRIPTION
+SMT Resistor
+Comment
+43
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R23
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+43
+DESCRIPTION
+SMT Resistor
+Comment
+43
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R24
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+20
+DESCRIPTION
+SMT Resistor
+Comment
+20
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R25
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R26
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R27
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+3.3K
+DESCRIPTION
+SMT Resistor
+Comment
+3.3K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R28
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+3.3K
+DESCRIPTION
+SMT Resistor
+Comment
+3.3K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R29
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+3.3K
+DESCRIPTION
+SMT Resistor
+Comment
+3.3K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R30
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+3.3K
+DESCRIPTION
+SMT Resistor
+Comment
+3.3K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R31
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+3.3K
+DESCRIPTION
+SMT Resistor
+Comment
+3.3K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R32
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+3.3K
+DESCRIPTION
+SMT Resistor
+Comment
+3.3K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R33
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+3.3K
+DESCRIPTION
+SMT Resistor
+Comment
+3.3K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R34
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+100K
+DESCRIPTION
+SMT Resistor
+Comment
+100K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R35
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+100K
+DESCRIPTION
+SMT Resistor
+Comment
+100K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R36
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+20
+DESCRIPTION
+SMT Resistor
+Comment
+20
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R37
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+20
+DESCRIPTION
+SMT Resistor
+Comment
+20
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R38
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+100K
+DESCRIPTION
+SMT Resistor
+Comment
+100K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R39
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+100K
+DESCRIPTION
+SMT Resistor
+Comment
+100K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R41
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R42
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+750K
+DESCRIPTION
+
+Comment
+750K
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R43
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+750K
+DESCRIPTION
+
+Comment
+750K
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R44
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+750K
+DESCRIPTION
+
+Comment
+750K
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R45
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+750K
+DESCRIPTION
+
+Comment
+750K
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R46
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R47
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+330K
+DESCRIPTION
+SMT Resistor
+Comment
+330K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R48
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+750K
+DESCRIPTION
+
+Comment
+750K
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R49
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+750K
+DESCRIPTION
+
+Comment
+750K
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R50
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1Meg
+DESCRIPTION
+
+Comment
+1Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R51
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+750K
+DESCRIPTION
+
+Comment
+750K
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R52
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1Meg
+DESCRIPTION
+
+Comment
+1Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R53
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+750K
+DESCRIPTION
+
+Comment
+750K
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R54
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1Meg
+DESCRIPTION
+
+Comment
+1Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R55
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+12K
+DESCRIPTION
+SMT Resistor
+Comment
+12K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R56
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R57
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R58
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R59
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+330K
+DESCRIPTION
+SMT Resistor
+Comment
+330K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R60
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1.2Meg
+DESCRIPTION
+
+Comment
+1.2Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R61
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1.2Meg
+DESCRIPTION
+
+Comment
+1.2Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R62
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1.2Meg
+DESCRIPTION
+
+Comment
+1.2Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R63
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+9.1K
+DESCRIPTION
+SMT Resistor
+Comment
+9.1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R64
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R65
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R66
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+330K
+DESCRIPTION
+SMT Resistor
+Comment
+330K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R67
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R68
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1.2Meg
+DESCRIPTION
+
+Comment
+1.2Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R69
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1.2Meg
+DESCRIPTION
+
+Comment
+1.2Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R70
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1.2Meg
+DESCRIPTION
+
+Comment
+1.2Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R71
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+4.3K
+DESCRIPTION
+SMT Resistor
+Comment
+4.3K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R72
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R73
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1.2Meg
+DESCRIPTION
+
+Comment
+1.2Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R74
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1.2Meg
+DESCRIPTION
+
+Comment
+1.2Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R75
+FOOTPRINT
+RESMMA0204VISHAY360X160
+PARTTYPE
+1.2Meg
+DESCRIPTION
+
+Comment
+1.2Meg
+Component Kind
+Standard
+Description
+
+Footprint
+RESMMA0204VISHAY360X160
+Ibis Model
+
+Library Name
+Resistance 0204.SchLib
+Library Reference
+HV resistor 0204
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R76
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+4.3K
+DESCRIPTION
+SMT Resistor
+Comment
+4.3K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R77
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+100K
+DESCRIPTION
+SMT Resistor
+Comment
+100K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R78
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R79
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+100K
+DESCRIPTION
+SMT Resistor
+Comment
+100K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R80
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R81
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R82
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R83
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R84
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R85
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R86
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R87
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R88
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R89
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+10K
+DESCRIPTION
+SMT Resistor
+Comment
+10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+R113
+FOOTPRINT
+Chip2PinSM0805RES
+PARTTYPE
+1K
+DESCRIPTION
+SMT Resistor
+Comment
+1K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+Chip2PinSM0805RES
+Ibis Model
+
+Library Name
+SCH - PASSIVES - RESISTOR.SCHLIB
+Library Reference
+Resistor
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+T1
+FOOTPRINT
+74941300
+PARTTYPE
+74941300
+DESCRIPTION
+
+Comment
+74941300
+Component Kind
+Standard
+Description
+
+Footprint
+74941300
+Ibis Model
+
+Library Name
+74941000 TRANSFORMER.SchLib
+Library Reference
+74941000 TRANSFORMER
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+T2
+FOOTPRINT
+74941300
+PARTTYPE
+74941300
+DESCRIPTION
+
+Comment
+74941300
+Component Kind
+Standard
+Description
+
+Footprint
+74941300
+Ibis Model
+
+Library Name
+74941000 TRANSFORMER.SchLib
+Library Reference
+74941000 TRANSFORMER
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+TH1
+FOOTPRINT
+NTC_0402_1005
+PARTTYPE
+NTC,10K
+DESCRIPTION
+SMT Resistor
+Comment
+NTC,10K
+Component Kind
+Standard
+Description
+SMT Resistor
+Footprint
+NTC_0402_1005
+Ibis Model
+
+Library Name
+SCH - PASSIVES - THERMISTOR PTC.SCHLIB
+Library Reference
+Thermistor PTC
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+U1
+FOOTPRINT
+ADBMS2950B
+PARTTYPE
+ADBMS2950
+DESCRIPTION
+
+Comment
+ADBMS2950
+Component Kind
+Standard
+Description
+
+Footprint
+ADBMS2950B
+Ibis Model
+
+Library Name
+ADBMS2950.SchLib
+Library Reference
+ADBMS2950
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+U2
+FOOTPRINT
+SOT95P280X145-5N
+PARTTYPE
+24LCO2BE
+DESCRIPTION
+
+Comment
+24LCO2BE
+Component Kind
+Standard
+Description
+
+Footprint
+SOT95P280X145-5N
+Ibis Model
+
+Library Name
+24LCO2B.SCHLIB
+Library Reference
+24LCO2BE
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+U3
+FOOTPRINT
+SOT95P280X100-5N
+PARTTYPE
+ADP7142AUJZ-5.0
+DESCRIPTION
+
+Comment
+ADP7142AUJZ-5.0
+Component Kind
+Standard
+Description
+
+Footprint
+SOT95P280X100-5N
+Ibis Model
+
+Library Name
+ADP7142AUJZ.SchLib
+Library Reference
+ADP7142AUJZ-5.0
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+U4
+FOOTPRINT
+SOIC127P1031X264-16N
+PARTTYPE
+ADuM6020-5BRIZ
+DESCRIPTION
+
+Comment
+ADuM6020-5BRIZ
+Component Kind
+Standard
+Description
+
+Footprint
+SOIC127P1031X264-16N
+Ibis Model
+
+Library Name
+ADuM6020.SchLib
+Library Reference
+ADuM6020-5BRIZ
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+U5
+FOOTPRINT
+DIO_BAS21VD_165
+PARTTYPE
+74HC2G14GV-Q100H
+DESCRIPTION
+
+Comment
+74HC2G14GV-Q100H
+Component Kind
+Standard
+Description
+
+Footprint
+DIO_BAS21VD_165
+Ibis Model
+
+Library Name
+74HC2G14GV-Q100H.SchLib
+Library Reference
+74HC2G14GV-Q100H
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+[
+DESIGNATOR
+U6
+FOOTPRINT
+SOIC127P1031X265-8N
+PARTTYPE
+ADuM225N0BRIZ
+DESCRIPTION
+
+Comment
+ADuM225N0BRIZ
+Component Kind
+Standard
+Description
+
+Footprint
+SOIC127P1031X265-8N
+Ibis Model
+
+Library Name
+ADuM225N0BRIZ.SchLib
+Library Reference
+ADuM225N0BRIZ
+PCB3D
+
+Pin Info
+
+Signal Integrity
+
+Simulation
+
+
+*
+
+*
+
+*
+
+*
+
+*
+
+*
+]
+(
+VREGF
+C32-2 1uF-2 Passive      
+C33-2 100nF-2 Passive      
+FB6-1 1.5k 100MHz- Passive      
+U1-42 ADBMS2950-VREG Passive      
+)
+(
+VREG
+C34-2 100nF-2 Passive      
+C35-2 100nF-2 Passive      
+C37-1 100nF-1 Passive      
+C46-2 10uF-2 Passive      
+D3-3 BAS70-04- Passive      
+D4-2 BAS70-04- Passive      
+FB1-2 1.5k 100MHz- Passive      
+FB3-2 1.5k 100MHz- Passive      
+FB6-2 1.5k 100MHz- Passive      
+J2-1 Header-1 Passive      
+J3-14 14 PIN-14 Passive      
+R27-2 3.3K-2 Passive      
+R28-2 3.3K-2 Passive      
+R29-2 3.3K-2 Passive      
+R30-2 3.3K-2 Passive      
+R31-2 3.3K-2 Passive      
+R32-2 3.3K-2 Passive      
+R33-2 3.3K-2 Passive      
+R38-1 100K-1 Passive      
+R39-1 100K-1 Passive      
+U1-25 ADBMS2950-ISOMD Passive      
+U2-4 24LCO2BE-Vcc Passive      
+U6-1 ADuM225N0BRIZ-VDD1 Passive      
+)
+(
+VREF2
+C29-2 1uF-2 Passive      
+U1-43 ADBMS2950-VREF2 Passive      
+)
+(
+VREF1P25
+C27-2 1uF-2 Passive      
+C38-2 100nF-2 Passive      
+C39-2 100nF-2 Passive      
+J4-14 14 PIN-14 Passive      
+R25-2 10K-2 Passive      
+R71-2 4.3K-2 Passive      
+R76-2 4.3K-2 Passive      
+U1-15 ADBMS2950-VREF1P25 Passive      
+)
+(
+VREF1
+C28-2 1uF-2 Passive      
+U1-45 ADBMS2950-VREF1 Passive      
+)
+(
+VNTC3
+R25-1 10K-1 Passive      
+R26-1 1K-1 Passive      
+TH1-2 NTC,10K-2 Passive      
+)
+(
+VDD
+C30-2 100nF-2 Passive      
+C48-2 100nF-2 Passive      
+C49-2 1uF-2 Passive      
+D3-2 BAS70-04- Passive      
+FB3-1 1.5k 100MHz- Passive      
+J2-4 Header-4 Passive      
+R113-1 1K-1 Passive      
+U1-40 ADBMS2950-VDD Passive      
+)
+(
+VBAT2
+C26-2 100nF-2 Passive      
+J4-8 14 PIN-8 Passive      
+R57-1 1K-1 Passive      
+R64-1 1K-1 Passive      
+U1-14 ADBMS2950-VBAT2 Passive      
+)
+(
+VBAT1
+C25-2 100nF-2 Passive      
+J4-7 14 PIN-7 Passive      
+R65-1 1K-1 Passive      
+U1-12 ADBMS2950-VBAT1 Passive      
+)
+(
+V10C
+J4-9 14 PIN-9 Passive      
+R82-1 1K-1 Passive      
+R89-1 10K-1 Passive      
+)
+(
+V10
+C24-2 100nF-2 Passive      
+R82-2 1K-2 Passive      
+U1-20 ADBMS2950-V10 Passive      
+)
+(
+V9
+C23-2 100nF-2 Passive      
+J4-6 14 PIN-6 Passive      
+J8-2 691216710002-2 Passive      
+U1-19 ADBMS2950-V9 Passive      
+)
+(
+V8C
+J4-10 14 PIN-10 Passive      
+R83-1 1K-1 Passive      
+R88-1 10K-1 Passive      
+)
+(
+V8
+C22-2 100nF-2 Passive      
+R83-2 1K-2 Passive      
+U1-13 ADBMS2950-V8 Passive      
+)
+(
+V7
+C21-2 100nF-2 Passive      
+J4-5 14 PIN-5 Passive      
+J8-1 691216710002-1 Passive      
+U1-17 ADBMS2950-V7 Passive      
+)
+(
+V6C
+J4-11 14 PIN-11 Passive      
+R84-1 1K-1 Passive      
+R87-1 10K-1 Passive      
+)
+(
+V6
+C20-2 100nF-2 Passive      
+R84-2 1K-2 Passive      
+U1-16 ADBMS2950-V6 Passive      
+)
+(
+V5C
+J4-4 14 PIN-4 Passive      
+R85-1 1K-1 Passive      
+R86-1 10K-1 Passive      
+)
+(
+V5
+C19-2 100nF-2 Passive      
+R85-2 1K-2 Passive      
+U1-6 ADBMS2950-V5 Passive      
+)
+(
+V4
+C18-2 100nF-2 Passive      
+J4-12 14 PIN-12 Passive      
+R26-2 1K-2 Passive      
+U1-18 ADBMS2950-V4 Passive      
+)
+(
+V3
+C17-2 100nF-2 Passive      
+J4-3 14 PIN-3 Passive      
+R78-2 1K-2 Passive      
+U1-10 ADBMS2950-V3 Passive      
+)
+(
+V2
+C16-2 100nF-2 Passive      
+J4-13 14 PIN-13 Passive      
+R72-2 1K-2 Passive      
+U1-2 ADBMS2950-V2 Passive      
+)
+(
+V1
+C15-2 100nF-2 Passive      
+J4-2 14 PIN-2 Passive      
+R56-1 10K-1 Passive      
+U1-48 ADBMS2950-VDD Passive      
+)
+(
+S2A
+J7-6 8 Pin 474818-E-6 Passive      
+U1-9 ADBMS2950-S2A Passive      
+)
+(
+S1A
+J7-4 8 Pin 474818-E-4 Passive      
+U1-5 ADBMS2950-S1A Passive      
+)
+(
+OCB
+J2-3 Header-3 Passive      
+J3-13 14 PIN-13 Passive      
+R39-2 100K-2 Passive      
+U1-38 ADBMS2950-OCB Passive      
+U6-3 ADuM225N0BRIZ-VIB Passive      
+)
+(
+OCA
+J2-6 Header-6 Passive      
+J3-12 14 PIN-12 Passive      
+R38-2 100K-2 Passive      
+U1-36 ADBMS2950-OCA Passive      
+U6-2 ADuM225N0BRIZ-VIA Passive      
+)
+(
+NetR81_2
+R81-2 10K-2 Passive      
+U5-6 74HC2G14GV-Q100H-1Y Passive      
+)
+(
+NetR75_1
+R75-1 1.2Meg- Passive      
+R76-1 4.3K-1 Passive      
+R77-1 100K-1 Passive      
+R78-1 1K-1 Passive      
+)
+(
+NetR74_1
+R74-1 1.2Meg- Passive      
+R75-2 1.2Meg- Passive      
+)
+(
+NetR73_1
+R73-1 1.2Meg- Passive      
+R74-2 1.2Meg- Passive      
+)
+(
+NetR70_1
+R70-1 1.2Meg- Passive      
+R71-1 4.3K-1 Passive      
+R72-1 1K-1 Passive      
+R79-1 100K-1 Passive      
+)
+(
+NetR69_1
+R69-1 1.2Meg- Passive      
+R70-2 1.2Meg- Passive      
+)
+(
+NetR68_1
+R68-1 1.2Meg- Passive      
+R69-2 1.2Meg- Passive      
+)
+(
+NetR61_1
+R61-1 1.2Meg- Passive      
+R62-2 1.2Meg- Passive      
+)
+(
+NetR60_1
+R60-1 1.2Meg- Passive      
+R61-2 1.2Meg- Passive      
+)
+(
+NetR53_1
+R53-1 750K- Passive      
+R54-2 1Meg- Passive      
+)
+(
+NetR52_1
+R52-1 1Meg- Passive      
+R53-2 750K- Passive      
+)
+(
+NetR51_1
+R51-1 750K- Passive      
+R52-2 1Meg- Passive      
+)
+(
+NetR50_1
+R50-1 1Meg- Passive      
+R51-2 750K- Passive      
+)
+(
+NetR48_1
+R48-1 750K- Passive      
+R49-2 750K- Passive      
+)
+(
+NetR45_1
+R45-1 750K- Passive      
+R48-2 750K- Passive      
+)
+(
+NetR43_1
+R43-1 750K- Passive      
+R44-2 750K- Passive      
+)
+(
+NetR42_1
+R42-1 750K- Passive      
+R43-2 750K- Passive      
+)
+(
+NetR35_2
+R35-2 100K-2 Passive      
+R36-2 20-2 Passive      
+U6-7 ADuM225N0BRIZ-VOA Passive      
+)
+(
+NetR34_2
+R34-2 100K-2 Passive      
+R37-2 20-2 Passive      
+U6-6 ADuM225N0BRIZ-VOB Passive      
+)
+(
+NetR20_2
+R20-2 15-2 Passive      
+T2-4 74941300- Passive      
+)
+(
+NetR19_2
+R19-2 15-2 Passive      
+T2-3 74941300- Passive      
+)
+(
+NetR14_2
+R14-2 15-2 Passive      
+T1-4 74941300- Passive      
+)
+(
+NetR13_2
+R13-2 15-2 Passive      
+T1-3 74941300- Passive      
+)
+(
+NetQ3_3
+Q3-3 STD4NK100Z-G Passive      
+R67-1 10K-1 Passive      
+)
+(
+NetQ3_2
+Q3-2 STD4NK100Z-S Passive      
+R63-2 9.1K-2 Passive      
+R64-2 1K-2 Passive      
+R65-2 1K-2 Passive      
+)
+(
+NetQ3_1
+Q3-1 STD4NK100Z-D Passive      
+R62-1 1.2Meg- Passive      
+)
+(
+NetQ2_3
+Q2-3 STD4NK100Z-G Passive      
+R58-1 10K-1 Passive      
+)
+(
+NetQ2_2
+Q2-2 STD4NK100Z-S Passive      
+R55-2 12K-2 Passive      
+R56-2 10K-2 Passive      
+R57-2 1K-2 Passive      
+)
+(
+NetQ2_1
+Q2-1 STD4NK100Z-D Passive      
+R54-1 1Meg- Passive      
+)
+(
+NetQ1_3
+Q1-3 STD4NK100Z-G Passive      
+R46-1 10K-1 Passive      
+)
+(
+NetQ1_1
+Q1-1 STD4NK100Z-D Passive      
+R44-1 750K- Passive      
+R45-2 750K- Passive      
+)
+(
+NetJ6_2
+J6-2 2 Pin-2 Passive      
+T2-1 74941300- Passive      
+)
+(
+NetJ6_1
+J6-1 2 Pin-1 Passive      
+T2-2 74941300- Passive      
+)
+(
+NetJ5_2
+J5-2 2 Pin-2 Passive      
+T1-1 74941300- Passive      
+)
+(
+NetJ5_1
+J5-1 2 Pin-1 Passive      
+T1-2 74941300- Passive      
+)
+(
+NetHVISO_L1
+HVISO-L1 236-202-P1 IO           
+HVISO-L2 236-202-P2 IO           
+R49-1 750K- Passive      
+R50-2 1Meg- Passive      
+)
+(
+NetHV3_L1
+HV3-L1 236-202-P1 IO           
+HV3-L2 236-202-P2 IO           
+R73-2 1.2Meg- Passive      
+)
+(
+NetHV2_L1
+HV2-L1 236-202-P1 IO           
+HV2-L2 236-202-P2 IO           
+R68-2 1.2Meg- Passive      
+)
+(
+NetHV1_L1
+HV1-L1 236-202-P1 IO           
+HV1-L2 236-202-P2 IO           
+R42-2 750K- Passive      
+R60-2 1.2Meg- Passive      
+)
+(
+NetFB5_1
+FB5-1 1.5k 100MHz- Passive      
+J1-5 6 Pin-5 Passive      
+)
+(
+NetFB4_2
+FB4-2 1.5k 100MHz- Passive      
+Q4-3 SI2301CDS-T1-GE3-D Passive      
+)
+(
+NetD5_2
+D5-2 BZT52H-C6V2,115-ANODE IO           
+R80-1 10K-1 Passive      
+)
+(
+NetD2_2
+D2-2 PESD12VL2BT- Passive      
+R20-1 15-1 Passive      
+R23-2 43-2 Passive      
+R24-2 20-2 Passive      
+)
+(
+NetD2_1
+D2-1 PESD12VL2BT- Passive      
+R19-1 15-1 Passive      
+R21-2 20-2 Passive      
+R22-2 43-2 Passive      
+)
+(
+NetD1_2
+D1-2 PESD12VL2BT- Passive      
+R14-1 15-1 Passive      
+R17-2 43-2 Passive      
+R18-2 20-2 Passive      
+)
+(
+NetD1_1
+D1-1 PESD12VL2BT- Passive      
+R13-1 15-1 Passive      
+R15-2 20-2 Passive      
+R16-2 43-2 Passive      
+)
+(
+NetC51_1
+C51-1 100nF-1 Passive      
+D3-1 BAS70-04- Passive      
+D4-1 BAS70-04- Passive      
+U5-5 74HC2G14GV-Q100H-VCC Passive      
+)
+(
+NetC50_2
+C50-2 470pF-2 Passive      
+R81-1 10K-1 Passive      
+U5-1 74HC2G14GV-Q100H-1A Passive      
+)
+(
+NetC48_1
+C48-1 100nF-1 Passive      
+U5-4 74HC2G14GV-Q100H-1Y Passive      
+)
+(
+NetC47_2
+C47-2 100nF-2 Passive      
+U5-3 74HC2G14GV-Q100H-2A Passive      
+)
+(
+NetC47_1
+C47-1 100nF-1 Passive      
+D4-3 BAS70-04- Passive      
+)
+(
+NetC45_2
+C45-2 100nF-2 Passive      
+FB1-1 1.5k 100MHz- Passive      
+U4-12 ADuM6020-5BRIZ-VISO Passive      
+U4-14 ADuM6020-5BRIZ-VSEL Passive      
+)
+(
+NetC45_1
+C45-1 100nF-1 Passive      
+FB2-1 1.5k 100MHz- Passive      
+U4-9 ADuM6020-5BRIZ-GNDISO Passive      
+U4-11 ADuM6020-5BRIZ-GNDISO Passive      
+U4-13 ADuM6020-5BRIZ-GNDISO Passive      
+U4-15 ADuM6020-5BRIZ-GNDISO Passive      
+)
+(
+NetC40_2
+C40-2 100nF-2 Passive      
+Q4-1 SI2301CDS-T1-GE3-G Passive      
+)
+(
+NetC36_1
+C36-1 100nF-1 Passive      
+C43-2 10uF-2 Passive      
+C44-2 100nF-2 Passive      
+D6-1 BZT52H-C6V2,115-CATHODE IO           
+FB5-2 1.5k 100MHz- Passive      
+R34-1 100K-1 Passive      
+R35-1 100K-1 Passive      
+U3-4 ADP7142AUJZ-5.0-SENSE/ADJ Passive      
+U3-5 ADP7142AUJZ-5.0-VOUT Passive      
+U4-5 ADuM6020-5BRIZ-VDDP Passive      
+U6-8 ADuM225N0BRIZ-VDD2 Passive      
+)
+(
+NetC13_2
+C13-2 100nF-2 Passive      
+R22-1 43-1 Passive      
+R23-1 43-1 Passive      
+)
+(
+NetC10_2
+C10-2 100nF-2 Passive      
+R16-1 43-1 Passive      
+R17-1 43-1 Passive      
+)
+(
+LVOCB
+J1-4 6 Pin-4 Passive      
+R37-1 20-1 Passive      
+)
+(
+LVOCA
+J1-3 6 Pin-3 Passive      
+R36-1 20-1 Passive      
+)
+(
+LVCC
+FB4-1 1.5k 100MHz- Passive      
+J1-1 6 Pin-1 Passive      
+)
+(
+LGND
+C36-2 100nF-2 Passive      
+C40-1 100nF-1 Passive      
+C41-1 1uF-1 Passive      
+C42-1 1uF-1 Passive      
+C43-1 10uF-1 Passive      
+C44-1 100nF-1 Passive      
+D6-2 BZT52H-C6V2,115-ANODE IO           
+J1-2 6 Pin-2 Passive      
+J1-6 6 Pin-6 Passive      
+R80-2 10K-2 Passive      
+U3-2 ADP7142AUJZ-5.0-GND Passive      
+U4-2 ADuM6020-5BRIZ-GND1 Passive      
+U4-3 ADuM6020-5BRIZ-PDIS Passive      
+U4-4 ADuM6020-5BRIZ-GND1 Passive      
+U4-6 ADuM6020-5BRIZ-GND1 Passive      
+U4-8 ADuM6020-5BRIZ-GND1 Passive      
+U6-5 ADuM225N0BRIZ-GND2 Passive      
+)
+(
+LDOIN
+C41-2 1uF-2 Passive      
+C42-2 1uF-2 Passive      
+D5-1 BZT52H-C6V2,115-CATHODE IO           
+Q4-2 SI2301CDS-T1-GE3-S Passive      
+U3-1 ADP7142AUJZ-5.0-VIN Passive      
+U3-3 ADP7142AUJZ-5.0-EN Passive      
+)
+(
+IPB
+C14-2 330pF-2 Passive      
+R24-1 20-1 Passive      
+U1-22 ADBMS2950-IPB Passive      
+)
+(
+IPA
+C11-2 330pF-2 Passive      
+R18-1 20-1 Passive      
+U1-26 ADBMS2950-IPA Passive      
+)
+(
+IMB
+C12-2 330pF-2 Passive      
+R21-1 20-1 Passive      
+U1-23 ADBMS2950-IMB Passive      
+)
+(
+IMA
+C9-2 330pF-2 Passive      
+R15-1 20-1 Passive      
+U1-27 ADBMS2950-IMA Passive      
+)
+(
+I3B
+J7-5 8 Pin 474818-E-5 Passive      
+U1-11 ADBMS2950-I3B Passive      
+)
+(
+I3A
+J7-1 8 Pin 474818-E-1 Passive      
+U1-1 ADBMS2950-I3A Passive      
+)
+(
+I2B
+J7-7 8 Pin 474818-E-7 Passive      
+U1-8 ADBMS2950-I2B Passive      
+)
+(
+I2A
+J7-8 8 Pin 474818-E-8 Passive      
+U1-7 ADBMS2950-I2A Passive      
+)
+(
+I1B
+J7-3 8 Pin 474818-E-3 Passive      
+U1-4 ADBMS2950-I1B Passive      
+)
+(
+I1A
+J7-2 8 Pin 474818-E-2 Passive      
+U1-3 ADBMS2950-I1A Passive      
+)
+(
+HV1_EN
+R41-2 1K-2 Passive      
+R66-2 330K-2 Passive      
+R67-2 10K-2 Passive      
+R113-2 1K-2 Passive      
+)
+(
+GPO6
+J3-2 14 PIN-2 Passive      
+R29-1 3.3K-1 Passive      
+U1-39 ADBMS2950-GPO6 Passive      
+)
+(
+GPO5
+J3-3 14 PIN-3 Passive      
+R30-1 3.3K-1 Passive      
+U1-37 ADBMS2950-GPO5 Passive      
+)
+(
+GPO4
+J3-4 14 PIN-4 Passive      
+R31-1 3.3K-1 Passive      
+U1-35 ADBMS2950-GPO4 Passive      
+)
+(
+GPO3
+J3-5 14 PIN-5 Passive      
+R46-2 10K-2 Passive      
+R47-1 330K-1 Passive      
+U1-34 ADBMS2950-GPO3 Passive      
+)
+(
+GPO2
+J3-6 14 PIN-6 Passive      
+R41-1 1K-1 Passive      
+U1-33 ADBMS2950-GPO2 Passive      
+)
+(
+GPO1
+J3-7 14 PIN-7 Passive      
+R58-2 10K-2 Passive      
+R59-2 330K-2 Passive      
+U1-32 ADBMS2950-GPO1 Passive      
+)
+(
+GPIO4
+J3-11 14 PIN-11 Passive      
+R27-1 3.3K-1 Passive      
+U1-31 ADBMS2950-GPIO4 Passive      
+U2-1 24LCO2BE-SCL Passive      
+)
+(
+GPIO3
+J3-10 14 PIN-10 Passive      
+R28-1 3.3K-1 Passive      
+U1-30 ADBMS2950-GPIO3 Passive      
+U2-3 24LCO2BE-SDA Passive      
+)
+(
+GPIO2
+J3-9 14 PIN-9 Passive      
+R32-1 3.3K-1 Passive      
+U1-29 ADBMS2950-GPIO2 Passive      
+)
+(
+GPIO1
+J3-8 14 PIN-8 Passive      
+R33-1 3.3K-1 Passive      
+U1-28 ADBMS2950-GPIO1 Passive      
+)
+(
+GND
+C9-1 330pF-1 Passive      
+C10-1 100nF-1 Passive      
+C11-1 330pF-1 Passive      
+C12-1 330pF-1 Passive      
+C13-1 100nF-1 Passive      
+C14-1 330pF-1 Passive      
+C15-1 100nF-1 Passive      
+C16-1 100nF-1 Passive      
+C17-1 100nF-1 Passive      
+C18-1 100nF-1 Passive      
+C19-1 100nF-1 Passive      
+C20-1 100nF-1 Passive      
+C21-1 100nF-1 Passive      
+C22-1 100nF-1 Passive      
+C23-1 100nF-1 Passive      
+C24-1 100nF-1 Passive      
+C25-1 100nF-1 Passive      
+C26-1 100nF-1 Passive      
+C27-1 1uF-1 Passive      
+C28-1 1uF-1 Passive      
+C29-1 1uF-1 Passive      
+C30-1 100nF-1 Passive      
+C31-1 1uF-1 Passive      
+C32-1 1uF-1 Passive      
+C33-1 100nF-1 Passive      
+C34-1 100nF-1 Passive      
+C35-1 100nF-1 Passive      
+C37-2 100nF-2 Passive      
+C38-1 100nF-1 Passive      
+C39-1 100nF-1 Passive      
+C46-1 10uF-1 Passive      
+C49-1 1uF-1 Passive      
+C50-1 470pF-1 Passive      
+C51-2 100nF-2 Passive      
+D1-3 PESD12VL2BT- Passive      
+D2-3 PESD12VL2BT- Passive      
+FB2-2 1.5k 100MHz- Passive      
+J2-2 Header-2 Passive      
+J2-5 Header-5 Passive      
+J3-1 14 PIN-1 Passive      
+J4-1 14 PIN-1 Passive      
+Q1-2 STD4NK100Z-S Passive      
+R47-2 330K-2 Passive      
+R55-1 12K-1 Passive      
+R59-1 330K-1 Passive      
+R63-1 9.1K-1 Passive      
+R66-1 330K-1 Passive      
+R77-2 100K-2 Passive      
+R79-2 100K-2 Passive      
+R86-2 10K-2 Passive      
+R87-2 10K-2 Passive      
+R88-2 10K-2 Passive      
+R89-2 10K-2 Passive      
+TH1-1 NTC,10K-1 Passive      
+U1-21 ADBMS2950-SDO Passive      
+U1-24 ADBMS2950-SDI Passive      
+U1-44 ADBMS2950-GND Passive      
+U1-46 ADBMS2950-SGND Passive      
+U1-47 ADBMS2950-RGND Passive      
+U1-49 ADBMS2950-49 Passive      
+U2-2 24LCO2BE-Vss Passive      
+U2-5 24LCO2BE-WP Passive      
+U5-2 74HC2G14GV-Q100H-GND Passive      
+U6-4 ADuM225N0BRIZ-GND1 Passive      
+)
+(
+DRIVE
+C31-2 1uF-2 Passive      
+U1-41 ADBMS2950-DRIVE Passive      
+)
